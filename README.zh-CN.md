@@ -157,6 +157,10 @@ Véra 是一款由 [Ava](https://ko-fi.com/yubaix) 和 [sparklerfish](https://ko
 
 玩得开心！:)
 
+> [!NOTE]
+> **译者补充（竖排中文版 KOReader）**：
+> 越狱完成后，如果你需要阅读竖排电子书，也可以参考安装支持竖排显示的 KOReader 分支版本：[aminztw/koreader-tategumi](https://github.com/aminztw/koreader-tategumi)。
+
 ## 故障排除
 
 ### 常见问题
