@@ -1,5 +1,7 @@
 # Véra
 
+**語言 / Language：** **繁體中文（台灣）** | [简体中文](./README.zh-CN.md) | [English](./vera.md)
+
 > 我們尋找的從來不是別的，而是人。我們不需要別的世界，我們需要的是鏡子。  
 > —— 史坦尼斯勞・萊姆（Stanisław Lem）
 

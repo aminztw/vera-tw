@@ -1,5 +1,7 @@
 # Véra
 
+**Language：** [繁體中文（台灣）](./README.md) | [简体中文](./README.zh-CN.md) | **English**
+
 > We’re not searching for anything except people. We don’t need other worlds. We need mirrors.  
 > - Stanisław Lem
 
